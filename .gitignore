@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Secrets / local state — never commit these
+config.json
+token_cache.bin
+*.bin
+
+# OS
+.DS_Store

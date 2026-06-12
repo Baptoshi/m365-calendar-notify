@@ -1,0 +1,11 @@
+{
+  "client_id": "PASTE-YOUR-APP-REGISTRATION-CLIENT-ID-HERE",
+  "tenant_id": "organizations",
+  "timezone": "Europe/Paris",
+  "reminder_minutes": 10,
+  "poll_interval_minutes": 5,
+  "lookahead_hours": 24,
+  "online_only": false,
+  "app_name": "Calendrier M365",
+  "icon": "x-office-calendar"
+}

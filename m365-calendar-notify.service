@@ -1,0 +1,15 @@
+[Unit]
+Description=M365 calendar desktop notifications (GNOME/KDE)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Adjust the path to wherever you cloned the repo.
+ExecStart=%h/m365-calendar-notify/calendar_notify.py --daemon
+Restart=on-failure
+RestartSec=30
+# notify-send needs the session bus; this is the user instance so it's already set.
+
+[Install]
+WantedBy=default.target
